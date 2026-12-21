@@ -1,0 +1,22 @@
+# Logs de execução
+*.log
+logs/
+
+# Relatórios e inventários
+*.csv
+reports/
+output/
+
+# Arquivos temporários
+*.tmp
+*.bak
+
+# Credenciais e configurações sensíveis
+.env
+.env.*
+*.secret
+secrets/
+credentials.json
+
+# Arquivos locais
+.vscode/
